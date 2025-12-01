@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "292633022638",
+    "project_id": "nutrition-logger-92e83",
+    "storage_bucket": "nutrition-logger-92e83.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:292633022638:android:7073f4c400cda37b4f1d3f",
+        "android_client_info": {
+          "package_name": "com.example.myapplication2"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBLdQlU3KArilMDD35AZm3tWR618Ta1pYc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
