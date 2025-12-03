@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/mobile_navigation"
+    app:startDestination="@+id/mealPlannerFragment">
+
+    <fragment
+        android:id="@+id/mealPlannerFragment"
+        android:name="com.example.nutritionlogger.ui.mealplanner.MealPlannerFragment"
+        android:label="Meals"
+        tools:layout="@layout/fragment_meal_planner" />
+
+    <fragment
+        android:id="@+id/addMealFragment"
+        android:name="com.example.nutritionlogger.ui.addmeal.AddMealFragment"
+        android:label="Add Meal"
+        tools:layout="@layout/fragment_add_meal" />
+
+    <fragment
+        android:id="@+id/navigation_notifications"
+        android:name="com.example.nutritionlogger.ui.notifications.NotificationsFragment"
+        android:label="Notifications"
+        tools:layout="@layout/fragment_notifications" />
+
+    <fragment
+        android:id="@+id/mealDetailFragment"
+        android:name="com.example.nutritionlogger.ui.mealplanner.MealDetailFragment"
+        android:label="Meal Detail" >
+        <argument
+            android:name="mealId"
+            app:argType="integer" />
+    </fragment>
+
+</navigation>

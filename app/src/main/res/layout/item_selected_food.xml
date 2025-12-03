@@ -1,0 +1,48 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="12dp"
+    android:background="#F5F5F5"
+    android:layout_marginBottom="8dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical">
+
+        <TextView
+            android:id="@+id/txtFoodName"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Chicken Breast"
+            android:textStyle="bold"
+            android:textSize="16sp" />
+
+        <TextView
+            android:id="@+id/txtFoodGrams"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="150g"
+            android:textSize="16sp" />
+
+        <TextView
+            android:id="@+id/btnDeleteFood"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="❌"
+            android:textSize="20sp"
+            android:paddingLeft="12dp" />
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/txtFoodMacros"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Calories: 245 | Protein: 42g | Carbs: 0g | Fats: 5g"
+        android:paddingTop="4dp"
+        android:textSize="14sp" />
+
+</LinearLayout>
