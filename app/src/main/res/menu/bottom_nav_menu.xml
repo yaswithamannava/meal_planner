@@ -10,5 +10,9 @@
         android:id="@+id/navigation_notifications"
         android:title="Notifications"
         android:icon="@android:drawable/ic_dialog_info" />
+    <item
+        android:id="@+id/navigation_calendar"
+        android:title="Calendar"
+        android:icon="@android:drawable/ic_menu_my_calendar" />
 
 </menu>
